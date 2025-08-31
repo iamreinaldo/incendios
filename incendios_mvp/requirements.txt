@@ -1,0 +1,9 @@
+
+pandas
+numpy
+requests
+matplotlib
+folium
+scikit-learn
+geopandas
+shapely
